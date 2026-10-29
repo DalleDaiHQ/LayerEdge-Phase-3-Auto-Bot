@@ -33,7 +33,7 @@
 
 ### 1️⃣ Clone & Install
 ```bash
-git clone https://github.com/cryptodai3/LayerEdge-Phase-3-Auto-Bot.git  
+git clone https://github.com/DalleDai/LayerEdge-Phase-3-Auto-Bot.git  
 ```
 ```bash
 cd LayerEdge-Phase-3-Auto-Bot  
@@ -118,7 +118,7 @@ module.exports = {
 - 💸 Use burner wallets with test tokens only
 
 ### 💬 Need Help?
-- 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/cryptodai3/LayerEdge-Phase-3-Auto-Bot/issues)
+- 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDai/LayerEdge-Phase-3-Auto-Bot/issues)
 - 💡 **Channel**: Join [@cryptodai3](https://t.me/cryptodai3)
 - 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
