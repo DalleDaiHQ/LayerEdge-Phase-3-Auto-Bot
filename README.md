@@ -33,7 +33,7 @@
 
 ### 1️⃣ Clone & Install
 ```bash
-git clone https://github.com/DalleDai/LayerEdge-Phase-3-Auto-Bot.git  
+git clone https://github.com/DalleDaiHQ/LayerEdge-Phase-3-Auto-Bot.git  
 ```
 ```bash
 cd LayerEdge-Phase-3-Auto-Bot  
@@ -84,22 +84,18 @@ npm start
 
 ## ⚙️ Configuration Options
 
-Edit `config.js` for advanced settings:
-```javascript
-module.exports = {
-  maxAccounts: 5,           // Simultaneous accounts
-  proxyRotation: 'auto',    // 'auto'|'manual'|'off'
-  claimInterval: '24h',     // Daily streak timing
-  headless: true           // Run in background
-}
-```
+The bot reads two files from the repo root:
+
+- `key.txt` – one account token per line
+- `proxy.txt` – optional, one proxy per line. Leave it empty to run without proxies.
+
+Both are read at startup, so there is nothing else to configure.
 
 ---
 
 ## 🌟 Pro Tips
 
 • Combine with the **Edgenos Light Node** for maximum efficiency  
-• Monitor performance with `logs/performance.log`  
 • Use private proxies for stable connections  
 
 ---
@@ -118,8 +114,8 @@ module.exports = {
 - 💸 Use burner wallets with test tokens only
 
 ### 💬 Need Help?
-- 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDai/LayerEdge-Phase-3-Auto-Bot/issues)
-- 💡 **Channel**: Join [@cryptodai3](https://t.me/cryptodai3)
+- 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDaiHQ/LayerEdge-Phase-3-Auto-Bot/issues)
+- 💡 **Channel**: Join [@dalle_dai](https://t.me/dalle_dai)
 - 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
 ### 🙌 Support Our Work
@@ -138,6 +134,6 @@ MIT License - Free for personal and commercial use
 ---
 
 **Happy Farming!** 🚀🌾  
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) & [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) & [YetiDAO](https://t.me/YetiDAO)*
 
 ---
