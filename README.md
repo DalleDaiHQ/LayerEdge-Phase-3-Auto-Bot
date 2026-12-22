@@ -115,7 +115,7 @@ Both are read at startup, so there is nothing else to configure.
 
 ### 💬 Need Help?
 - 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDaiHQ/LayerEdge-Phase-3-Auto-Bot/issues)
-- 💡 **Channel**: Join [@dalle_dai](https://t.me/dalle_dai)
+- 💡 **Channel**: Join [@dalle_dai](https://t.me/DalleDai)
 - 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
 ### 🙌 Support Our Work
@@ -134,6 +134,6 @@ MIT License - Free for personal and commercial use
 ---
 
 **Happy Farming!** 🚀🌾  
-*Brought to you by [DalleDai](https://t.me/dalle_dai) & [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/DalleDai) & [YetiDAO](https://t.me/YetiDAO)*
 
 ---
